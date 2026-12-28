@@ -1,5 +1,9 @@
 # PhotoSort
 
+[![tests](https://github.com/d0xt0p/PhotoSort/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/d0xt0p/PhotoSort/actions/workflows/tests.yml)
+[![Release](https://img.shields.io/github/v/release/d0xt0p/PhotoSort)](https://github.com/d0xt0p/PhotoSort/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](#лицензия)
+
 **PhotoSort** — быстрая сортировка файлов на Windows по дате и другим признакам. По умолчанию находит фотографии JPG/JPEG и RAW, читает дату съёмки из EXIF и раскладывает файлы по папкам `ГГГГ\ММ\ДД`.
 
 Проект рассчитан в том числе на очень большие архивы и папки восстановления данных: движок работает потоково, читает метаданные в несколько потоков, сохраняет прогресс сканирования и не загружает список файлов целиком в память.
@@ -27,7 +31,7 @@ Python, Pillow и ExifTool для работы программы не нужн�
 
 ## Быстрый запуск
 
-1. Скачайте репозиторий (или ZIP-архив из раздела Releases после публикации релиза) и распакуйте его целиком.
+1. Скачайте [последний релиз](https://github.com/d0xt0p/PhotoSort/releases/latest) или клонируйте репозиторий. Архив распакуйте целиком.
 2. Дважды щёлкните **`SortPhotos.cmd`**.
 3. Введите исходную папку. Папка результата по умолчанию — `<исходная>_sorted`; можно указать свою.
 4. Выберите, что делать с оригиналами: `1` — перенести (по умолчанию), `2` — скопировать.
